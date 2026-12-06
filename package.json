@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "dev": "vite"
+  },
+  "dependencies": {
+    "create": "^0.5.5",
+    "latest": "^0.2.0",
+    "vite": "^8.3.8"
+  }
+}
